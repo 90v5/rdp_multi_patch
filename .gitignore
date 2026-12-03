@@ -1,0 +1,21 @@
+# Build output
+*.o
+*.obj
+*.pdb
+
+# Microsoft binaries: large and proprietary, keep them out of the repo
+termsrv.dll
+termsrv.dll.*
+*.dll
+
+# Logs / Python cache
+*.log
+__pycache__/
+*.pyc
+
+# Editors and OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
